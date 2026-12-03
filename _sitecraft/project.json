@@ -6,7 +6,7 @@
     "headingFont": "Raleway",
     "bodyFont": "Open Sans",
     "accentColor": "#216318",
-    "bgColor": "#695743",
+    "bgColor": "#6a4d2c",
     "textColor": "#e7d7c5",
     "pageWidth": "medium",
     "sidePadding": 24,
@@ -76,13 +76,13 @@
         }
       ],
       "_migrated": true,
-      "height": 3810,
+      "height": 3760,
       "elements": [
         {
           "id": "bpoa7v8g",
           "type": "shape",
           "x": 0,
-          "y": 5,
+          "y": 0,
           "w": 960,
           "h": 3760,
           "shapeType": "rect",
@@ -108,11 +108,11 @@
           "gradientType": "linear",
           "gradientStops": [
             {
-              "color": "#665942",
+              "color": "#4e361d",
               "pos": 3
             },
             {
-              "color": "#ad967b",
+              "color": "#d29d60",
               "pos": 30
             },
             {
@@ -120,11 +120,11 @@
               "pos": 37
             },
             {
-              "color": "#907c64",
+              "color": "#d3b697",
               "pos": 36
             },
             {
-              "color": "#170c02",
+              "color": "#ff7b00",
               "pos": 100
             }
           ],
@@ -1976,7 +1976,7 @@
   },
   "siteFooter": {
     "show": true,
-    "bgColor": "#081921",
+    "bgColor": "#382c1f",
     "textColor": "#cccccc",
     "socialLinks": [
       {
@@ -2025,7 +2025,7 @@
             "opacity": 100,
             "fill": {
               "kind": "solid",
-              "color": "#3a2c1d",
+              "color": "#6e3a02",
               "c2": "#1a2744",
               "angle": 135,
               "site": null,
@@ -2045,8 +2045,8 @@
             "opacity": 100,
             "fill": {
               "kind": "gradient",
-              "color": "#cdb9a2",
-              "c2": "#764f23",
+              "color": "#ffb057",
+              "c2": "#804400",
               "angle": 135,
               "site": null,
               "site2": null
@@ -2071,7 +2071,7 @@
               "site": null,
               "site2": null
             },
-            "combine": "none"
+            "combine": "subtract"
           }
         ]
       },
