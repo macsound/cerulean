@@ -1878,7 +1878,7 @@
         {
           "id": "2yrvyd2w",
           "type": "heading",
-          "x": 420,
+          "x": 380,
           "y": 120,
           "w": 200,
           "h": 30,
@@ -1903,7 +1903,8 @@
           "html": "<a href=\"https://calendly.com/macsound/new-meeting\" target=\"_blank\" rel=\"noopener\"><font color=\"#ffffff\">Schedule Time With Me</font></a>",
           "textColor": "#ffffff",
           "shineEffect": true,
-          "shineMode": "scroll"
+          "shineMode": "scroll",
+          "align": "center"
         }
       ],
       "includeInNav": false
