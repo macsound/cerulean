@@ -968,7 +968,8 @@
             "shadowX": 0,
             "shadowY": 1,
             "opacity": 100,
-            "smartShadow": true
+            "smartShadow": true,
+            "haloEdge": "crisp"
           },
           "align": "center"
         },
@@ -1536,7 +1537,8 @@
             "shadowX": 0,
             "shadowY": 1,
             "opacity": 100,
-            "smartShadow": true
+            "smartShadow": true,
+            "haloEdge": "crisp"
           }
         },
         {
@@ -1781,7 +1783,8 @@
             "shadowX": 0,
             "shadowY": 1,
             "opacity": 100,
-            "smartShadow": true
+            "smartShadow": true,
+            "haloEdge": "crisp"
           },
           "bodyFont": "Open Sans"
         },
@@ -1911,7 +1914,8 @@
             "shadowY": 1,
             "opacity": 100,
             "smartShadow": true,
-            "innerShadow": false
+            "innerShadow": false,
+            "haloEdge": "crisp"
           },
           "text": "Schedule Time With Me",
           "level": 4,
