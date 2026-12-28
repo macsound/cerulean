@@ -128,11 +128,27 @@
               "pos": 100
             }
           ],
-          "noiseAmount": 0
+          "noiseAmount": 0,
+          "gradMotion": {
+            "angle": 0,
+            "speed": 1,
+            "trigger": "once",
+            "interval": 5,
+            "mode": "drift"
+          },
+          "finish": {
+            "id": "mesh",
+            "depth": 13,
+            "scale": 58,
+            "light": 315,
+            "amount": 49,
+            "fade": "down",
+            "seed": 7
+          }
         },
         {
           "id": "a28q909t",
-          "type": "heading",
+          "type": "text",
           "x": 310,
           "y": 35,
           "w": 450,
@@ -1525,7 +1541,7 @@
         },
         {
           "id": "kigmg88r",
-          "type": "heading",
+          "type": "text",
           "x": 50,
           "y": 344,
           "w": 550,
@@ -1657,7 +1673,7 @@
         },
         {
           "id": "o500qt00",
-          "type": "heading",
+          "type": "text",
           "x": 30,
           "y": 2770,
           "w": 550,
@@ -1702,7 +1718,7 @@
         },
         {
           "id": "m3ru3f4k",
-          "type": "heading",
+          "type": "text",
           "x": 30,
           "y": 3310,
           "w": 550,
@@ -1877,7 +1893,7 @@
         },
         {
           "id": "2yrvyd2w",
-          "type": "heading",
+          "type": "text",
           "x": 380,
           "y": 120,
           "w": 200,
@@ -2110,5 +2126,6 @@
       "pngSize": 1024
     }
   ],
-  "blocks": []
+  "blocks": [],
+  "typesMerged": true
 }
