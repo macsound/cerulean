@@ -2019,7 +2019,7 @@
       "id": "by07zadq",
       "title": "About Sitecraft",
       "slug": "sitecraft",
-      "height": 890,
+      "height": 1130,
       "elements": [
         {
           "id": "385n0pih",
@@ -2476,6 +2476,104 @@
               }
             }
           ]
+        },
+        {
+          "id": "hckqh8fd",
+          "type": "table",
+          "x": 160,
+          "y": 690,
+          "w": 640,
+          "h": 300,
+          "rows": 7,
+          "cols": 2,
+          "headerRow": true,
+          "headerCol": false,
+          "striped": true,
+          "tblBorder": "grid",
+          "colAlign": [
+            "center",
+            "left"
+          ],
+          "cells": [
+            [
+              "PUBLISH / One click",
+              "Send your site to GitHub Pages without leaving the app."
+            ],
+            [
+              "PHONE / Mobile preview",
+              "See how your page stacks on a small screen before it's live."
+            ],
+            [
+              "BLOCKS / Reuse your work",
+              "Save a group of elements and place it on any page."
+            ],
+            [
+              "ICONS / Icon maker",
+              "Design an icon in layers and edit it later."
+            ],
+            [
+              "PATTERNS / Pattern fills",
+              "Fill a shape with a pattern and scale it as far as you like. "
+            ],
+            [
+              "SPEED / Weight check",
+              "See which parts of a page could slow down an older phone device."
+            ],
+            [
+              "EXPORT / Save as PDF",
+              "Keep a copy of any page as it looks in the app."
+            ]
+          ],
+          "style": {
+            "bg": "transparent",
+            "border": "none",
+            "borderColor": "#307FE2",
+            "borderWidth": 2,
+            "radius": 0,
+            "shadow": false,
+            "shadowColor": "rgba(0,0,0,.9)",
+            "shadowBlur": 2,
+            "shadowX": 0,
+            "shadowY": 1,
+            "opacity": 100
+          }
+        },
+        {
+          "id": "plm0s0d6",
+          "type": "text",
+          "x": 30,
+          "y": 1010,
+          "w": 880,
+          "h": 80,
+          "style": {
+            "bg": "transparent",
+            "border": "none",
+            "borderColor": "#307FE2",
+            "borderWidth": 2,
+            "radius": 0,
+            "shadow": true,
+            "shadowColor": "rgba(0,0,0,.9)",
+            "shadowBlur": 2,
+            "shadowX": 0,
+            "shadowY": 1,
+            "opacity": 100,
+            "smartShadow": false,
+            "innerShadow": false
+          },
+          "bodyFont": "Open Sans",
+          "text": "Made on your Mac and published to GitHub.",
+          "level": 1,
+          "was": {
+            "text": {
+              "words": "Made on your Mac and published to GitHub.",
+              "f": {
+                "html": "<p>Made on your Mac and published to GitHub.<br></p>"
+              }
+            }
+          },
+          "align": "center",
+          "shineEffect": true,
+          "shineMode": "once"
         }
       ],
       "includeInNav": true
