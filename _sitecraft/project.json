@@ -2105,7 +2105,7 @@
           "x": 70,
           "y": 190,
           "w": 820,
-          "h": 80,
+          "h": 100,
           "html": "Sitecraft is a website builder for the Mac. Drag blocks onto a page, make them look <strong>fabulous</strong>, and publish. Your site lives in your own GitHub account, with <strong>no monthly subscription fee</strong>.",
           "style": {
             "bg": "transparent",
