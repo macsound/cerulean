@@ -2019,7 +2019,7 @@
       "id": "by07zadq",
       "title": "About Sitecraft",
       "slug": "sitecraft",
-      "height": 1130,
+      "height": 1180,
       "elements": [
         {
           "id": "385n0pih",
@@ -2574,6 +2574,30 @@
           "align": "center",
           "shineEffect": true,
           "shineMode": "once"
+        },
+        {
+          "id": "7ct4h1ll",
+          "type": "text",
+          "x": 340,
+          "y": 1060,
+          "w": 280,
+          "h": 40,
+          "html": "<p><a href=\"https://github.com/macsound/Sitecraft\" target=\"_blank\" rel=\"noopener\">Download from GitHub</a></p>",
+          "style": {
+            "bg": "transparent",
+            "border": "none",
+            "borderColor": "#307FE2",
+            "borderWidth": 2,
+            "radius": 0,
+            "shadow": false,
+            "shadowColor": "rgba(0,0,0,.9)",
+            "shadowBlur": 2,
+            "shadowX": 0,
+            "shadowY": 1,
+            "opacity": 100
+          },
+          "bodyFont": "Open Sans",
+          "align": "center"
         }
       ],
       "includeInNav": true
