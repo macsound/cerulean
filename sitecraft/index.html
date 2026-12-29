@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>About Sitecraft — Cerulean</title>
+<link rel="stylesheet" href="assets/css/sitecraft.css">
+
+<script>if(window.NodeList&&!NodeList.prototype.forEach)NodeList.prototype.forEach=Array.prototype.forEach;</script>
+<script>(function(){try{var w=screen.width,m=document.querySelector('meta[name=viewport]');if(m&&w>600&&w<960)m.setAttribute('content','width=960');}catch(e){}})();</script>
+<style>
+html{scroll-behavior:smooth}
+.sc-header{position:-webkit-sticky;position:sticky;top:0;z-index:100;background:#31566d;border-bottom:1px solid #e8e8e8}
+.sc-header-inner{max-width:960px;margin:0 auto;padding:0 28px;height:56px;display:flex;align-items:center;gap:32px}
+.sc-logo{font-size:18px;font-weight:700;color:#e7d7c5;text-decoration:none;flex-shrink:0}
+.sc-nav{display:flex;gap:24px;margin-left:auto}
+.sc-nav a{font-size:13px;font-weight:500;color:#e7d7c5;text-decoration:none;padding:4px 0;border-bottom:2px solid transparent;transition:all .15s}
+.sc-footer{width:100%}
+.sc-footer-inner{display:flex;flex-direction:column;gap:12px}
+.sc-foot-social-row{display:flex;gap:16px;flex-wrap:wrap}
+.sc-foot-social{display:inline-flex;width:24px;height:24px;color:rgba(255,255,255,.55);text-decoration:none;transition:color .15s,opacity .15s;opacity:.7}
+.sc-foot-social:hover{opacity:1;color:#fff}
+.sc-foot-social svg{width:100%;height:100%}
+.sc-foot-nav{display:flex;gap:18px;flex-wrap:wrap}
+.sc-foot-nav a{font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;opacity:.55;transition:opacity .15s}
+.sc-foot-nav a:hover{opacity:1}
+.sc-page a{color:#e7d7c5;text-decoration:underline}
+.sc-page a:hover{opacity:.8}
+.sc-nav a,.sc-logo{text-decoration:none!important}
+/* Explicit reset for any <p>/<div> line-wrapping contenteditable produced inside
+   saved text content — <p> carries a real browser-default margin (~1em) that
+   neither this stylesheet nor the editor's own .ce-text previously reset, which is
+   the most likely source of a line spacing mismatch between the two: if a line
+   happened to be wrapped in <p> rather than plain <div>, it would silently add
+   real vertical space here that wasn't visible while editing. */
+.sc-page>[data-type="text"] p,.sc-page>[data-type="text"] div{margin:0}
+.sc-page{position:relative;z-index:0;min-height:1130px;max-width:960px;margin:0 auto;overflow:hidden}
+/* Lightbox video player (the full-screen darkened modal that opens on clicking a
+   video thumbnail) — sized relative to the actual site width so it's always
+   visibly narrower than the page itself regardless of which width setting a
+   project uses, not a fixed pixel value that could equal or exceed the page on
+   a narrow site. Roughly 1.7x the original fixed 480px size on desktop. Mobile
+   override below keeps the original fixed size completely unchanged. */
+.sc-vp-wrap{position:relative;width:85vw;width:min(85vw,816px);aspect-ratio:16/9;border-radius:10px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.8)}
+/* Shine sweep — diagonal highlight animating across a button/badge */
+.sc-shine{position:relative;overflow:hidden}
+.sc-shine::after{content:'';position:absolute;top:0;left:-75%;width:50%;height:100%;
+  background:linear-gradient(120deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.65) 50%,rgba(255,255,255,0) 100%);
+  transform:skewX(-20deg);pointer-events:none}
+.sc-shine.sc-shine-loop::after{animation:sc-shine-sweep 2.6s ease-in-out infinite}
+.sc-shine.sc-shine-play::after{animation:sc-shine-sweep-once 1.3s ease-in-out 1}
+@keyframes sc-shine-sweep{0%{left:-75%}55%{left:125%}100%{left:125%}}
+@keyframes sc-shine-sweep-once{0%{left:-75%}100%{left:125%}}
+/* Text shine: unlike the box shine above, this one is clipped to the LETTERS. A
+   copy of the text, drawn on top, whose only visible part is a moving highlight
+   (background-clip:text). The same loop/once/scroll/repeat classes drive it. */
+.sc-tshine{background-image:linear-gradient(105deg,rgba(255,255,255,0) 42%,rgba(255,255,255,.95) 50%,rgba(255,255,255,0) 58%);background-size:250% 100%;background-repeat:no-repeat;background-position:150% 0;-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent!important;pointer-events:none}
+/* A second, blurred copy of the same highlight, so the sweep is visible even when the
+   letters are already white (a white highlight over white letters shows nothing; the glow
+   around their edges does). */
+.sc-tshine-glow{opacity:1;background-image:linear-gradient(105deg,rgba(255,255,255,0) 34%,rgba(255,255,255,1) 50%,rgba(255,255,255,0) 66%)}
+.sc-tshine.sc-shine-loop{animation:sc-tshine-sweep 2.6s ease-in-out infinite}
+.sc-tshine.sc-shine-play{animation:sc-tshine-sweep-once 1.3s ease-in-out 1}
+/* Reduce Motion (real, or simulated with the toolbar switch): shine sweeps once in 1s, then rests. */
+@media (prefers-reduced-motion:reduce){.sc-shine.sc-shine-loop::after,.sc-shine.sc-shine-play::after{animation:sc-shine-sweep-once 1s ease-in-out 1!important}.sc-tshine.sc-shine-loop,.sc-tshine.sc-shine-play{animation:sc-tshine-sweep-once 1s ease-in-out 1!important}}
+@keyframes sc-tshine-sweep{0%{background-position:150% 0}55%{background-position:-50% 0}100%{background-position:-50% 0}}
+@keyframes sc-tshine-sweep-once{0%{background-position:150% 0}100%{background-position:-50% 0}}
+/* Tiles — matches the editor's CSS exactly, since both need to look identical */
+.sc-tiles-wrap{display:flex;width:100%}
+.sc-tiles-track{display:flex;overflow:hidden;transition:transform .4s ease}
+.sc-tile-card{position:relative;flex-shrink:0}
+.sc-tile-perspective{width:100%;height:100%;perspective:1200px;position:relative}
+.sc-tile-inner{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.4,.2,.2,1);transform-style:preserve-3d}
+.sc-tile-card.flipped .sc-tile-inner{transform:rotateY(180deg)}
+.sc-tile-face{position:absolute;top:0;right:0;bottom:0;left:0;border-radius:12px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.sc-tile-back{transform:rotateY(180deg)}
+.sc-tiles-wrap.transition-fade .sc-tile-inner{transition:none;transform:none!important}
+.sc-tiles-wrap.transition-fade .sc-tile-face{transition:opacity .5s ease;backface-visibility:visible;-webkit-backface-visibility:visible;transform:none}
+.sc-tiles-wrap.transition-fade .sc-tile-front{opacity:1;z-index:2}
+.sc-tiles-wrap.transition-fade .sc-tile-back{opacity:0;z-index:1}
+.sc-tiles-wrap.transition-fade .sc-tile-card.flipped .sc-tile-front{opacity:0}
+.sc-tiles-wrap.transition-fade .sc-tile-card.flipped .sc-tile-back{opacity:1;z-index:3}
+.sc-tile-flipbtn{position:absolute;bottom:12px;right:12px;width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.92);display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;box-shadow:0 2px 8px rgba(0,0,0,.3)}
+.sc-tile-flipbtn::before,.sc-tile-flipbtn::after{content:'';position:absolute;background:#222;transition:transform .3s}
+.sc-tile-flipbtn::before{width:14px;height:2px}
+.sc-tile-flipbtn::after{width:2px;height:14px}
+.sc-tile-card.flipped .sc-tile-flipbtn::before{transform:rotate(45deg)}
+.sc-tile-card.flipped .sc-tile-flipbtn::after{transform:rotate(45deg)}
+.sc-tiles-nav{display:flex;gap:8px;margin-top:10px}
+.sc-tiles-arrow{width:36px;height:36px;border-radius:50%;background:rgba(0,0,0,.08);border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:18px;color:inherit}
+.sc-tiles-arrow:hover{background:rgba(0,0,0,.16)}
+.sc-acc{width:100%;line-height:1.45}
+.sc-acc-i{border-bottom:1px solid var(--sc-border,rgba(0,0,0,.14))}
+.sc-acc-i summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 4px;font-weight:600;cursor:pointer}
+.sc-acc-i summary::-webkit-details-marker{display:none}
+.sc-acc-i summary::after{content:'';width:8px;height:8px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg);transition:transform .15s;flex-shrink:0;margin-right:4px}
+.sc-acc-i[open] summary::after{transform:rotate(-135deg)}
+.sc-acc-i summary:focus-visible{outline:2px solid var(--sc-accent,#007BA7);outline-offset:2px}
+.sc-acc-a{padding:0 4px 16px;opacity:.85}
+.sc-acc-cards .sc-acc-i{border:1px solid var(--sc-border,rgba(0,0,0,.14));border-radius:10px;margin-bottom:8px;background:var(--sc-surface,transparent)}
+.sc-acc-cards summary{padding:14px 16px}.sc-acc-cards .sc-acc-a{padding:0 16px 16px}
+.sc-gal{display:grid;width:100%}
+.sc-gal-i{margin:0;position:relative;overflow:hidden}
+.sc-gal-i img{width:100%;height:100%;object-fit:cover;display:block}
+.sc-gal-i img[data-lightbox]{cursor:zoom-in}
+.sc-gal-i figcaption{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-size:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+.sc-tbl-wrap{width:100%;overflow-x:auto}
+.sc-tbl{width:100%;border-collapse:collapse;font-size:inherit}
+.sc-tbl th,.sc-tbl td{padding:10px 12px;vertical-align:top}
+.sc-tbl th{font-weight:700}
+.sc-tbl thead th{background:var(--sc-surface-2,rgba(0,0,0,.05))}
+.sc-tbl th[data-dir=asc]::after{content:' ▲';font-size:.7em}.sc-tbl th[data-dir=desc]::after{content:' ▼';font-size:.7em}
+.sc-tbl-rows th,.sc-tbl-rows td{border-bottom:1px solid var(--sc-border,rgba(0,0,0,.14))}
+.sc-tbl-grid th,.sc-tbl-grid td{border:1px solid var(--sc-border,rgba(0,0,0,.14))}
+.sc-tbl-striped tbody tr:nth-child(even){background:var(--sc-surface,rgba(0,0,0,.04))}
+.sc-form{display:flex;flex-direction:column;gap:14px;width:100%;position:relative}
+.sc-f-row label{display:block;font-weight:600;margin-bottom:6px;font-size:.9em}
+.sc-f-row input[type=text],.sc-f-row input[type=email],.sc-f-row input[type=tel],.sc-f-row textarea,.sc-f-row select{width:100%;box-sizing:border-box;font:inherit;color:inherit;padding:10px 12px;border:1px solid var(--sc-border,rgba(0,0,0,.25));border-radius:8px;background:var(--sc-bg,#fff)}
+.sc-f-row textarea{resize:vertical;min-height:90px}
+.sc-f-row input:focus-visible,.sc-f-row textarea:focus-visible,.sc-f-row select:focus-visible,.sc-f-btn:focus-visible{outline:2px solid var(--sc-accent,#007BA7);outline-offset:1px}
+.sc-f-check label{display:flex;gap:8px;align-items:center;font-weight:400}
+.sc-f-btn{align-self:flex-start;font:inherit;font-weight:700;padding:10px 24px;border:0;border-radius:var(--sc-radius,8px);background:var(--sc-accent,#007BA7);color:var(--sc-on-accent,#fff);cursor:pointer}
+.sc-f-btn:disabled{opacity:.6;cursor:default}
+.sc-f-msg{margin:0;font-size:.9em;min-height:1.2em}.sc-f-msg.ok{color:#15803d}.sc-f-msg.err{color:#b91c1c}
+.sc-embed iframe{max-width:100%}
+.sc-embed>iframe:only-child{width:100%!important;height:100%!important;border:0}
+@media(max-width:600px){
+  .sc-header-inner{padding:0 16px}
+  .sc-nav{gap:14px}
+  .sc-nav a{font-size:12px}
+  .sc-page{overflow-x:hidden;min-height:auto}
+  /* Tiles at mobile — two real bugs here, not one:
+     (1) The outer per-element wrapper (data-type="tiles") never got a mobile
+     override at all — every other element type (text/heading/image/video/
+     shape/divider/button/badge/audio) has one below, but tiles was missed
+     entirely, almost certainly because this media query predates Tiles
+     shipping (Build 72). Confirmed by direct measurement in a real browser:
+     without this rule, the wrapper (and everything inside it, since "100%"
+     is relative to IT) stays pinned at its original desktop pixel width —
+     e.g. 900px inside a 390px phone viewport — so only a cropped-in sliver
+     of the first card was ever visible, the flip button was positioned
+     hundreds of pixels off-screen to the right, and the other cards never
+     rendered on screen at all. This single missing rule is why "the tiles
+     don't fit" and "no flip button" were really the same root cause.
+     (2) Fixed-size desktop cards need a real swipeable mobile layout, not just
+     a smaller fixed width: native horizontal scroll with scroll-snap, each
+     card sized to leave a visible sliver of the next one so it's obvious
+     there's more to swipe to — this replaces the old approach (a full-width
+     card with JS-driven arrow paging) which also depended on cards.length
+     exceeding visibleCount to even show paging controls at all; with the
+     default 3 cards at the default visibleCount of 3, that condition was
+     never true, so arrow paging never appeared regardless of this bug.
+     Desktop's arrow nav is hidden here since swipe fully replaces it as the
+     mobile interaction. */
+  .sc-page>[data-type="tiles"]{width:100%!important;height:auto!important}
+  .sc-tiles-nav{display:none!important}
+  .sc-tiles-track{
+    width:100%!important;overflow-x:auto!important;overflow-y:hidden;
+    -webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;scroll-behavior:smooth;
+  }
+  .sc-tile-card{
+    width:calc(100% - 40px)!important;max-width:340px;height:auto!important;
+    aspect-ratio:var(--car)!important;scroll-snap-align:start;scroll-snap-stop:always;
+  }
+  /* Lightbox player at mobile: explicitly unchanged from its original fixed
+     480x270 size, not scaled down from the new larger desktop default — the
+     desktop size increase should have zero effect here. */
+  .sc-vp-wrap{width:480px;aspect-ratio:auto;height:270px}
+  /* Base: every absolutely-positioned element drops into normal document flow, stacked
+     in the order generated above (which is sorted top-to-bottom, left-to-right by
+     canvas position — see sortedElements — so this reflects how the page visually
+     reads on desktop, not just whatever order elements were added while editing). */
+  .sc-page>[style*="position:absolute"]{position:relative!important;left:auto!important;top:auto!important;margin-bottom:16px}
+  /* Background shapes (large, page-spanning — tagged data-bg at publish time) are the
+     one exception: joining the normal flow like every other element turns a tall
+     desktop-proportioned shape into its own huge solid block (a "wall" of just the
+     gradient, with real content pushed below it) once its fixed height is replaced by
+     an aspect-ratio-driven one at mobile width. Instead it stays a true backdrop,
+     absolutely positioned to cover exactly .sc-page's actual height — whatever that
+     ends up being once the real content has stacked — rather than imposing its own. */
+  .sc-page>[data-bg="true"]{position:absolute!important;top:0!important;right:0!important;bottom:0!important;left:0!important;left:0!important;top:0!important;width:100%!important;height:100%!important;aspect-ratio:auto!important;margin-bottom:0!important;z-index:-1!important}
+  /* Full-width, content-driven types: text/media grow to fill the screen. aspect-ratio
+     (from --ar) keeps images/video/shapes from collapsing to zero height once their
+     fixed pixel height is replaced with auto — without it, any child sized as a
+     percentage of the parent's height (e.g. a video thumbnail at height:100%) has
+     nothing to measure against and disappears. */
+  .sc-page>[data-type="text"],.sc-page>[data-type="heading"]{width:100%!important;height:auto!important}
+  .sc-page>[data-type="typoicon"]{width:var(--w,200px)!important;max-width:100%;height:auto!important;aspect-ratio:var(--ar)}
+  .sc-page>[data-type="image"],.sc-page>[data-type="video"],.sc-page>[data-type="shape"],.sc-page>[data-type="divider"]{width:100%!important;height:auto!important;aspect-ratio:var(--ar)}
+  /* Compact types: buttons and badges should keep their natural (content-hugging) size
+     on mobile too, not stretch edge-to-edge — width:auto here would actually do the
+     opposite of what's wanted (a normal-flow block element with width:auto fills its
+     container), so max-content is used instead, matching how these already size on
+     desktop. max-width guards against an unusually long label overflowing the screen. */
+  .sc-page>[data-type="button"],.sc-page>[data-type="badge"]{width:max-content!important;height:auto!important;max-width:100%}
+  /* A 3D button or badge keeps its designed shape and shrinks only if the screen is narrower. */
+  .sc-page>[data-td][data-type="button"],.sc-page>[data-td][data-type="badge"]{width:var(--w)!important;aspect-ratio:var(--ar)}
+  /* Audio player controls conventionally span full width on mobile. */
+  .sc-page>[data-type="audio"]{width:100%!important;height:auto!important}
+  .sc-page>[data-type="embed"]{width:100%!important;height:auto!important;aspect-ratio:var(--ar)}
+  .sc-page>[data-type="accordion"],.sc-page>[data-type="table"],.sc-page>[data-type="form"],.sc-page>[data-type="gallery"]{width:100%!important;height:auto!important}
+  .sc-gal{grid-template-columns:repeat(2,1fr)!important}.sc-gal[data-cols="1"]{grid-template-columns:1fr!important}
+  /* Side margins: everything but backgrounds and edge-to-edge elements sits 16px in from each side. */
+  .sc-page>:not([data-bg]):not([data-bleed]){margin-left:16px!important;margin-right:16px!important;max-width:calc(100% - 32px)!important;box-sizing:border-box}
+  .sc-page>[data-bleed]{margin-left:0!important;margin-right:0!important}
+}
+/* Between phone and full width the page keeps its size and scrolls sideways. It used to be cut off. */
+@media(min-width:601px){.sc-page{min-width:960px}}
+.sc-fx{display:none}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){.sc-fx{display:block}.sc-grad{-webkit-text-fill-color:transparent}.sc-gt{color:transparent!important}}
+@supports not (inset:0){.sc-nav a{margin-left:24px}.sc-foot-nav a{margin-right:18px}.sc-foot-social{margin-right:16px}.sc-footer-inner>*{margin-bottom:12px}.sc-form>.sc-f-row,.sc-form>.sc-f-btn{margin-bottom:14px}.sc-f-check input{margin-right:8px}.sc-tile-card{margin-right:16px}.sc-tiles-arrow{margin-right:8px}}
+@supports not (display:grid){.sc-gal-i{float:left;width:32%;margin:0 1% 1% 0}.sc-gal[data-cols="1"] .sc-gal-i{width:100%}.sc-gal[data-cols="2"] .sc-gal-i{width:49%}.sc-gal[data-cols="4"] .sc-gal-i{width:24%}}
+@media(max-width:600px){@supports not (aspect-ratio:1/1){
+.sc-page>[data-type="image"]:not([data-bg]),.sc-page>[data-type="video"]:not([data-bg]),.sc-page>[data-type="shape"]:not([data-bg]),.sc-page>[data-type="divider"]:not([data-bg]),.sc-page>[data-type="embed"]:not([data-bg]){height:calc((100vw - 32px)*var(--r,.6))!important}
+.sc-page>[data-bleed]:not([data-bg]){height:calc(100vw*var(--r,.6))!important}
+.sc-page>[data-type="typoicon"],.sc-page>[data-td][data-type="button"],.sc-page>[data-td][data-type="badge"]{height:calc(var(--w,200px)*var(--r,1))!important}
+.sc-tile-card{height:calc((100vw - 72px)*var(--cr,1.3))!important}
+}}
+</style>
+</head>
+<body style="margin:0;background:#31566d">
+
+<div class="sc-page">
+<div data-type="heading" style="position:absolute;left:280px;top:30px;z-index:0;width:400px;height:90px;overflow:visible;--ar:400/90;--r:0.2250;--w:400px;"><h1 class="sc-lx sc-fx" aria-hidden="true" style="font-family:'Raleway',sans-serif;font-size:58px;margin:0;padding:4px;text-align:center;max-width:100%;overflow-wrap:break-word;word-wrap:break-word;position:absolute;left:0;right:0;top:0;z-index:0;pointer-events:none;-webkit-user-select:none;user-select:none;color:#f4f1ea;text-shadow:0.35px -0.35px 0 #f4f1ea,0.71px -0.71px 0 #f8f6f1,-0.78px 1.20px 1.10px rgba(0,0,0,0.38),0 0.40px 0.50px rgba(0,0,0,0.23);">SITECRAFT</h1><h1 style="font-family:'Raleway',sans-serif;font-size:58px;margin:0;padding:4px;text-align:center;max-width:100%;overflow-wrap:break-word;word-wrap:break-word;color:#e7d7c5;position:relative;z-index:1;">SITECRAFT</h1></div>
+<div data-type="heading" style="position:absolute;left:255px;top:120px;z-index:2;width:450px;height:80px;overflow:hidden;--ar:450/80;--r:0.1778;--w:450px;"><h1 style="font-family:'Raleway',sans-serif;margin:0;padding:4px;text-align:center;max-width:100%;overflow-wrap:break-word;word-wrap:break-word;color:#e7d7c5;"><span class="sc-grad" data-stops="#00ff91,#618eff,#5ec8ff" style="color:#40c7da;background-image: linear-gradient(90deg, rgb(0, 255, 145), rgb(97, 142, 255), rgb(94, 200, 255));background-clip: text;-webkit-box-decoration-break: slice">Build your site by hand. No code.</span></h1><h1 aria-hidden="true" class="sc-tshine sc-fx" data-shine-mode="once" data-shine-interval="5" style="font-family:'Raleway',sans-serif;margin:0;padding:4px;text-align:center;max-width:100%;overflow-wrap:break-word;word-wrap:break-word;position:absolute;left:0;right:0;top:0;z-index:5;pointer-events:none;user-select:none;"><span class="sc-grad" data-stops="#00ff91,#618eff,#5ec8ff" style="color:#40c7da;background-image: linear-gradient(90deg, rgb(0, 255, 145), rgb(97, 142, 255), rgb(94, 200, 255));background-clip: text;-webkit-box-decoration-break: slice">Build your site by hand. No code.</span></h1><h1 aria-hidden="true" class="sc-tshine sc-tshine-glow sc-fx" data-shine-mode="once" data-shine-interval="5" style="font-family:'Raleway',sans-serif;margin:0;padding:4px;text-align:center;max-width:100%;overflow-wrap:break-word;word-wrap:break-word;position:absolute;left:0;right:0;top:0;z-index:5;pointer-events:none;user-select:none;filter:blur(3.0px) drop-shadow(0 0 4.8px rgba(255,255,255,.95)) drop-shadow(0 0 10.2px rgba(255,255,255,.7));"><span class="sc-grad" data-stops="#00ff91,#618eff,#5ec8ff" style="color:#40c7da;background-image: linear-gradient(90deg, rgb(0, 255, 145), rgb(97, 142, 255), rgb(94, 200, 255));background-clip: text;-webkit-box-decoration-break: slice">Build your site by hand. No code.</span></h1></div>
+<div data-type="heading" style="position:absolute;left:70px;top:190px;z-index:4;width:820px;height:80px;overflow:hidden;--ar:820/80;--r:0.0976;--w:820px;"><h2 style="font-family:'Raleway',sans-serif;margin:0;padding:4px;text-align:left;max-width:100%;overflow-wrap:break-word;word-wrap:break-word;color:#e7d7c5;">Sitecraft is a website builder for the Mac. Drag blocks onto a page, make them look <strong>fabulous</strong>, and publish. Your site lives in your own GitHub account, with <strong>no monthly subscription fee</strong>.</h2></div>
+<div data-type="tiles" style="position:absolute;left:30px;top:320px;z-index:6;width:900px;height:340px;overflow:hidden;--ar:900/340;--r:0.3778;--w:900px;"><div class="sc-tiles-wrap transition-flip" id="tilesgroup-chskvfwr" data-visible="4" data-gap="40" data-total="4" data-page="0" style="justify-content:flex-start">
+    <div class="sc-tiles-track" style="width:900px;gap:40px"><div class="sc-tile-card" id="tile-chskvfwr-c0" style="width:195px;height:340px;--car:195/340;--cr:1.7436">
+      <div class="sc-tile-perspective" style="height:285.6px;margin-top:27.2px"><div class="sc-tile-inner">
+        <div class="sc-tile-face sc-tile-front"><div style="position:absolute;top:0;right:0;bottom:0;left:0;background:#307FE2"></div><div style="position:absolute;top:0;right:0;bottom:0;left:0"><div class="sc-tile-slot" style="position:relative;margin:8px 0 0 9px;width:186px;max-width:calc(100% - 9px);min-height:56px;font-size:22px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Raleway',sans-serif;font-weight:700;line-height:1.2">Put it anywhere.</div><div class="sc-tile-slot" style="position:relative;margin:-32px 0 0 12px;width:183px;max-width:calc(100% - 12px);min-height:20px;font-size:12px;color:#d1d9ff;overflow:visible;overflow-wrap:break-word;font-weight:600;letter-spacing:.02em;opacity:.85">What you see is what you publish.</div><div class="sc-tile-slot" style="position:relative;margin:14px 0 0 10px;width:185px;max-width:calc(100% - 10px);min-height:100px;font-size:14px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Open Sans',sans-serif;line-height:1.4">Place text, photos, video and shapes exactly where you want them. There's no template to fight.</div></div></div>
+        <div class="sc-tile-face sc-tile-back"><div style="position:absolute;top:0;right:0;bottom:0;left:0;background:url('https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-12-29 at 3.40.55 PM.png') center/cover no-repeat #1a2744"></div><div style="position:absolute;top:0;right:0;bottom:0;left:0"><div class="sc-tile-slot" style="position:relative;margin:44px 0 0 20px;width:175px;max-width:calc(100% - 20px);min-height:56px;font-size:22px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Raleway',sans-serif;font-weight:700;line-height:1.2">More detail</div><div class="sc-tile-slot" style="position:relative;margin:4px 0 0 20px;width:175px;max-width:calc(100% - 20px);min-height:100px;font-size:14px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Open Sans',sans-serif;line-height:1.4">Add the back-side content here.</div></div></div>
+      </div>
+      <div class="sc-tile-flipbtn" onclick="scToggleTile('chskvfwr-c0')"></div>
+      </div>
+    </div><div class="sc-tile-card" id="tile-chskvfwr-c1" style="width:195px;height:340px;--car:195/340;--cr:1.7436">
+      <div class="sc-tile-perspective" style="height:285.6px;margin-top:27.2px"><div class="sc-tile-inner">
+        <div class="sc-tile-face sc-tile-front"><div style="position:absolute;top:0;right:0;bottom:0;left:0;background:#307FE2"></div><div style="position:absolute;top:0;right:0;bottom:0;left:0"><div class="sc-tile-slot" style="position:relative;margin:8px 0 0 9px;width:186px;max-width:calc(100% - 9px);min-height:56px;font-size:22px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Raleway',sans-serif;font-weight:700;line-height:1.2">Movement, when you want it.</div><div class="sc-tile-slot" style="position:relative;margin:0px 0 0 12px;width:183px;max-width:calc(100% - 12px);min-height:20px;font-size:12px;color:#d1d9ff;overflow:visible;overflow-wrap:break-word;font-weight:600;letter-spacing:.02em;opacity:.85">parallax, shine, or drifting gradient.</div><div class="sc-tile-slot" style="position:relative;margin:6px 0 0 10px;width:185px;max-width:calc(100% - 10px);min-height:100px;font-size:14px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Open Sans',sans-serif;line-height:1.4">Effects can follow scrolling or the mouse, and stay still with reduce motion enabled on the user's device. </div></div></div>
+        <div class="sc-tile-face sc-tile-back"><div style="position:absolute;top:0;right:0;bottom:0;left:0;background:url('https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-12-29 at 3.39.00 PM.png') center/cover no-repeat #1a2744"></div><div style="position:absolute;top:0;right:0;bottom:0;left:0"></div></div>
+      </div>
+      <div class="sc-tile-flipbtn" onclick="scToggleTile('chskvfwr-c1')"></div>
+      </div>
+    </div><div class="sc-tile-card" id="tile-chskvfwr-c2" style="width:195px;height:340px;--car:195/340;--cr:1.7436">
+      <div class="sc-tile-perspective" style="height:285.6px;margin-top:27.2px"><div class="sc-tile-inner">
+        <div class="sc-tile-face sc-tile-front"><div style="position:absolute;top:0;right:0;bottom:0;left:0;background:#307FE2"></div><div style="position:absolute;top:0;right:0;bottom:0;left:0"><div class="sc-tile-slot" style="position:relative;margin:8px 0 0 9px;width:186px;max-width:calc(100% - 9px);min-height:56px;font-size:22px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Raleway',sans-serif;font-weight:700;line-height:1.2">Test it on older devices.</div><div class="sc-tile-slot" style="position:relative;margin:0px 0 0 12px;width:183px;max-width:calc(100% - 12px);min-height:20px;font-size:12px;color:#d1d9ff;overflow:visible;overflow-wrap:break-word;font-weight:600;letter-spacing:.02em;opacity:.85">side by side.</div><div class="sc-tile-slot" style="position:relative;margin:-1px 0 0 10px;width:185px;max-width:calc(100% - 10px);min-height:100px;font-size:14px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Open Sans',sans-serif;line-height:1.4">When an older browser can't show an effect, it gets a simpler version, all built into an interactive testing suite for visually comparing up to 4 browsers together. </div></div></div>
+        <div class="sc-tile-face sc-tile-back"><div style="position:absolute;top:0;right:0;bottom:0;left:0;background:url('https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-12-29 at 3.37.40 PM.png') center/cover no-repeat #1a2744"></div><div style="position:absolute;top:0;right:0;bottom:0;left:0"></div></div>
+      </div>
+      <div class="sc-tile-flipbtn" onclick="scToggleTile('chskvfwr-c2')"></div>
+      </div>
+    </div><div class="sc-tile-card" id="tile-chskvfwr-c3" style="width:195px;height:340px;--car:195/340;--cr:1.7436">
+      <div class="sc-tile-perspective" style="height:285.6px;margin-top:27.2px"><div class="sc-tile-inner">
+        <div class="sc-tile-face sc-tile-front"><div style="position:absolute;top:0;right:0;bottom:0;left:0;background:#307FE2"></div><div style="position:absolute;top:0;right:0;bottom:0;left:0"><div class="sc-tile-slot" style="position:relative;margin:8px 0 0 9px;width:186px;max-width:calc(100% - 9px);min-height:56px;font-size:22px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Raleway',sans-serif;font-weight:700;line-height:1.2">Back in Time.</div><div class="sc-tile-slot" style="position:relative;margin:-32px 0 0 12px;width:183px;max-width:calc(100% - 12px);min-height:20px;font-size:12px;color:#d1d9ff;overflow:visible;overflow-wrap:break-word;font-weight:600;letter-spacing:.02em;opacity:.85">88 restore points</div><div class="sc-tile-slot" style="position:relative;margin:14px 0 0 10px;width:185px;max-width:calc(100% - 10px);min-height:100px;font-size:14px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Open Sans',sans-serif;line-height:1.4">Sitecraft saves restore points as you work, and you can add your own.</div></div></div>
+        <div class="sc-tile-face sc-tile-back"><div style="position:absolute;top:0;right:0;bottom:0;left:0;background:#1a2744"></div><div style="position:absolute;top:0;right:0;bottom:0;left:0"><div class="sc-tile-slot" style="position:relative;margin:44px 0 0 20px;width:175px;max-width:calc(100% - 20px);min-height:56px;font-size:22px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Raleway',sans-serif;font-weight:700;line-height:1.2">More detail</div><div class="sc-tile-slot" style="position:relative;margin:4px 0 0 20px;width:175px;max-width:calc(100% - 20px);min-height:100px;font-size:14px;color:#ffffff;overflow:visible;overflow-wrap:break-word;font-family:'Open Sans',sans-serif;line-height:1.4">Add the back-side content here.</div></div></div>
+      </div>
+      <div class="sc-tile-flipbtn" onclick="scToggleTile('chskvfwr-c3')"></div>
+      </div>
+    </div></div>
+  </div></div>
+<div data-type="table" style="position:absolute;left:160px;top:690px;z-index:8;width:640px;height:300px;overflow:hidden;--ar:640/300;--r:0.4688;--w:640px;"><div class="sc-tbl-wrap" style="font-family:'Open Sans',sans-serif;font-size:16px;color:#e7d7c5;"><table class="sc-tbl sc-tbl-grid sc-tbl-striped"><thead><tr><th scope="col" style="text-align:center">PUBLISH / One click</th><th scope="col" style="text-align:left">Send your site to GitHub Pages without leaving the app.</th></tr></thead><tbody><tr><td style="text-align:center">PHONE / Mobile preview</td><td style="text-align:left">See how your page stacks on a small screen before it's live.</td></tr><tr><td style="text-align:center">BLOCKS / Reuse your work</td><td style="text-align:left">Save a group of elements and place it on any page.</td></tr><tr><td style="text-align:center">ICONS / Icon maker</td><td style="text-align:left">Design an icon in layers and edit it later.</td></tr><tr><td style="text-align:center">PATTERNS / Pattern fills</td><td style="text-align:left">Fill a shape with a pattern and scale it as far as you like. </td></tr><tr><td style="text-align:center">SPEED / Weight check</td><td style="text-align:left">See which parts of a page could slow down an older phone device.</td></tr><tr><td style="text-align:center">EXPORT / Save as PDF</td><td style="text-align:left">Keep a copy of any page as it looks in the app.</td></tr></tbody></table></div></div>
+<div data-type="heading" style="position:absolute;left:30px;top:1010px;z-index:10;width:880px;height:80px;overflow:visible;--ar:880/80;--r:0.0909;--w:880px;"><h1 style="font-family:'Raleway',sans-serif;margin:0;padding:4px;text-align:center;max-width:100%;overflow-wrap:break-word;word-wrap:break-word;color:#e7d7c5;text-shadow:0px 1px 2px rgba(0,0,0,.9);">Made on your Mac and published to GitHub.</h1><h1 aria-hidden="true" class="sc-tshine sc-fx" data-shine-mode="once" data-shine-interval="5" style="font-family:'Raleway',sans-serif;margin:0;padding:4px;text-align:center;max-width:100%;overflow-wrap:break-word;word-wrap:break-word;position:absolute;left:0;right:0;top:0;z-index:5;pointer-events:none;user-select:none;">Made on your Mac and published to GitHub.</h1><h1 aria-hidden="true" class="sc-tshine sc-tshine-glow sc-fx" data-shine-mode="once" data-shine-interval="5" style="font-family:'Raleway',sans-serif;margin:0;padding:4px;text-align:center;max-width:100%;overflow-wrap:break-word;word-wrap:break-word;position:absolute;left:0;right:0;top:0;z-index:5;pointer-events:none;user-select:none;filter:blur(3.0px) drop-shadow(0 0 4.8px rgba(255,255,255,.95)) drop-shadow(0 0 10.2px rgba(255,255,255,.7));">Made on your Mac and published to GitHub.</h1></div>
+</div>
+<footer class="sc-footer" style="background:#32566d">
+  <div class="sc-footer-inner" style="max-width:960px;margin:0 auto;padding:28px 28px 20px;font-family:'Open Sans',sans-serif">
+    <div class="sc-foot-social-row"><a href="https://www.linkedin.com/in/stephen-gozza" class="sc-foot-social" target="_blank" rel="noopener" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a><a href="https://www.instagram.com/macsound/" class="sc-foot-social" target="_blank" rel="noopener" title="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a><a href="#" class="sc-foot-social" data-em="bWFjc291bmRAZ21haWwuY29t" onclick="this.href='mailto:'+atob(this.dataset.em);return true;" title="Email" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a></div>
+    <div class="sc-foot-nav"><a href="../parametric-light-louver-generator/">parametric_light_louver_generator</a><a href="./">About Sitecraft</a></div>
+    <div class="sc-foot-copy" style="color:#cccccc">© 2026 Stephen Gozza — All rights reserved  </div>
+  </div>
+</footer>
+<style>.sc-fin,.sc-fl{background-repeat:repeat}
+.sc-fl{-webkit-background-clip:text!important;background-clip:text!important}
+.sc-fl,.sc-fl *,.sc-face,.sc-face *{color:transparent!important;-webkit-text-fill-color:transparent!important;text-shadow:none!important}
+.sc-fl *,.sc-lx *,.sc-face *{background:none!important}
+.sc-lx *{color:inherit!important;-webkit-text-fill-color:currentColor!important}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){.sc-press,.sc-press *{color:transparent!important;-webkit-text-fill-color:transparent!important;background:none!important}}
+</style>
+
+
+
+<script>
+(function(){
+  function play(el){el.classList.remove('sc-shine-play');void el.offsetWidth;el.classList.add('sc-shine-play');}
+  document.querySelectorAll('.sc-shine,.sc-tshine').forEach(function(el){
+    var mode=el.getAttribute('data-shine-mode')||'loop';
+    if(mode==='loop'){el.classList.add('sc-shine-loop');return;}
+    if(mode==='once'){play(el);}
+    else if(mode==='interval'){
+      var secs=parseFloat(el.getAttribute('data-shine-interval'))||5;
+      play(el);setInterval(function(){play(el);},Math.max(1,secs)*1000);
+    }else if((mode==='scroll'||mode==='scroll1')&&window.IntersectionObserver){
+      var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){play(el);if(mode==='scroll1')io.disconnect();}});},{threshold:0.4});
+      io.observe(el);
+    }
+  });
+})();
+</script>
+
+
+<script>
+// Tiles: flip/fade toggle and carousel paging for the published site. Every
+// trigger and outcome is logged to the browser console (prefixed
+// [Sitecraft]) — a live site has no in-app log panel, so the console is the
+// only place this can surface if a card fails to flip or the carousel
+// doesn't advance.
+function scToggleTile(cardUid) {
+  console.log('[Sitecraft] Tile flip triggered: ' + cardUid);
+  var cardEl = document.getElementById('tile-' + cardUid);
+  if (!cardEl) { console.error('[Sitecraft] Tile flip failed — card element not found: ' + cardUid); return; }
+  cardEl.classList.toggle('flipped');
+  var nowFlipped = cardEl.classList.contains('flipped');
+  console.log('[Sitecraft] Tile flip complete: ' + cardUid + ' -> now showing ' + (nowFlipped ? 'back' : 'front'));
+}
+function scTilesNav(groupId, direction) {
+  console.log('[Sitecraft] Tiles carousel nav triggered: group=' + groupId + ', direction=' + direction);
+  var wrap = document.getElementById('tilesgroup-' + groupId);
+  if (!wrap) { console.error('[Sitecraft] Tiles nav failed — group element not found: ' + groupId); return; }
+  var track = wrap.querySelector('.sc-tiles-track');
+  var cards = track ? track.querySelectorAll('.sc-tile-card') : null;
+  if (!track || !cards || !cards.length) { console.error('[Sitecraft] Tiles nav failed — track or cards not found: ' + groupId); return; }
+  // On narrow viewports CSS switches cards to full-width, one at a time —
+  // the "how many are visible" count used for paging has to match that at
+  // runtime, or paging would skip cards (advancing by the desktop count's
+  // worth of card-widths while only one card-width is actually on screen).
+  var isMobile = window.innerWidth <= 600;
+  var visible = isMobile ? 1 : (parseInt(wrap.dataset.visible, 10) || 3);
+  var gap = isMobile ? 0 : (parseInt(wrap.dataset.gap, 10) || 16);
+  var total = cards.length;
+  var cardW = cards[0].getBoundingClientRect().width;
+  var step = cardW + gap;
+  var maxStart = Math.max(0, total - visible);
+  var currentStart = parseInt(wrap.dataset.start, 10) || 0;
+  var newStart = Math.min(maxStart, Math.max(0, currentStart + direction * visible));
+  wrap.dataset.start = newStart;
+  track.style.transform = 'translateX(' + (-newStart * step) + 'px)';
+  console.log('[Sitecraft] Tiles carousel nav complete: group=' + groupId + ', start ' + currentStart + ' -> ' + newStart + ' (of ' + total + ' cards, ' + visible + ' visible, mobile=' + isMobile + ')');
+}
+</script>
+
+</body>
+</html>
