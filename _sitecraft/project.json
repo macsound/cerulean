@@ -82,9 +82,9 @@
           "id": "bpoa7v8g",
           "type": "shape",
           "x": 0,
-          "y": 5,
+          "y": 0,
           "w": 960,
-          "h": 4880,
+          "h": 4890,
           "shapeType": "rect",
           "fillColor": "#ff52f9",
           "style": {
@@ -100,7 +100,7 @@
             "shadowY": 4,
             "opacity": 100
           },
-          "locked": true,
+          "locked": false,
           "fillType": "gradient",
           "gradientColor1": "#374148",
           "gradientColor2": "#018df9",
@@ -135,7 +135,7 @@
             "scale": 58,
             "light": 315,
             "amount": 49,
-            "fade": "down",
+            "fade": "none",
             "seed": 7
           }
         },
