@@ -76,7 +76,7 @@
         }
       ],
       "_migrated": true,
-      "height": 3760,
+      "height": 4500,
       "elements": [
         {
           "id": "bpoa7v8g",
@@ -84,7 +84,7 @@
           "x": 0,
           "y": 5,
           "w": 960,
-          "h": 3760,
+          "h": 4490,
           "shapeType": "rect",
           "fillColor": "#ff52f9",
           "style": {
@@ -108,34 +108,27 @@
           "gradientType": "linear",
           "gradientStops": [
             {
-              "color": "#4e361d",
+              "color": "#bdeeff",
               "pos": 3
             },
             {
-              "color": "#d29d60",
+              "color": "#60cbd2",
               "pos": 30
             },
             {
-              "color": "#f2ebe3",
+              "color": "#e3edf2",
               "pos": 37
             },
             {
-              "color": "#d3b697",
+              "color": "#97c4d3",
               "pos": 36
             },
             {
-              "color": "#ff7b00",
+              "color": "#00fffb",
               "pos": 100
             }
           ],
           "noiseAmount": 0,
-          "gradMotion": {
-            "angle": 0,
-            "speed": 1,
-            "trigger": "once",
-            "interval": 5,
-            "mode": "drift"
-          },
           "finish": {
             "id": "mesh",
             "depth": 13,
@@ -955,7 +948,7 @@
           "y": 160,
           "w": 80,
           "h": 30,
-          "html": "<p><a href=\"https://raw.githubusercontent.com/macsound/cerulean/main/assets/files/sgozza26e.docx\" data-sc-file=\"assets/files/sgozza26e.docx\" target=\"_blank\" rel=\"noopener\"><b><a href=\"https://raw.githubusercontent.com/macsound/cerulean/main/assets/files/sgozza-cpm26c.pdf\" data-sc-file=\"assets/files/sgozza-cpm26c.pdf\" target=\"_blank\" rel=\"noopener\">Resume</a></b></a></p>",
+          "html": "<p><a href=\"https://raw.githubusercontent.com/macsound/cerulean/main/assets/files/sgozza26e.docx\" data-sc-file=\"assets/files/sgozza26e.docx\" target=\"_blank\" rel=\"noopener\"><b></b></a><b><a href=\"https://raw.githubusercontent.com/macsound/cerulean/main/assets/files/sgozza-cpm26c.pdf\" data-sc-file=\"assets/files/sgozza-cpm26c.pdf\" target=\"_blank\" rel=\"noopener\">Resume</a></b></p>",
           "style": {
             "bg": "transparent",
             "border": "none",
@@ -971,7 +964,8 @@
             "smartShadow": true,
             "haloEdge": "crisp"
           },
-          "align": "center"
+          "align": "center",
+          "textColor": "#ffffff"
         },
         {
           "id": "35tw37iy",
@@ -1113,11 +1107,11 @@
                 "fillColor": "#307FE2",
                 "gradientStops": [
                   {
-                    "color": "#ab6b23",
+                    "color": "#239aa9",
                     "pos": 0
                   },
                   {
-                    "color": "#653d13",
+                    "color": "#144367",
                     "pos": 100
                   }
                 ],
@@ -1201,11 +1195,11 @@
                 "fillColor": "#307FE2",
                 "gradientStops": [
                   {
-                    "color": "#ab6b23",
+                    "color": "#239aa9",
                     "pos": 0
                   },
                   {
-                    "color": "#653d13",
+                    "color": "#144367",
                     "pos": 100
                   }
                 ],
@@ -1289,11 +1283,11 @@
                 "fillColor": "#307FE2",
                 "gradientStops": [
                   {
-                    "color": "#ab6b23",
+                    "color": "#239aa9",
                     "pos": 0
                   },
                   {
-                    "color": "#653d13",
+                    "color": "#144367",
                     "pos": 100
                   }
                 ],
@@ -1411,7 +1405,7 @@
             "innerStrength": 35,
             "backdropBlur": 8
           },
-          "locked": true
+          "locked": false
         },
         {
           "id": "twxdpf9p",
@@ -1421,7 +1415,7 @@
           "w": 960,
           "h": 100,
           "shapeType": "rect",
-          "fillColor": "#674014",
+          "fillColor": "#146665",
           "style": {
             "bg": "transparent",
             "border": "none",
@@ -1433,8 +1427,14 @@
             "shadowBlur": 2,
             "shadowX": 0,
             "shadowY": 1,
-            "opacity": 44
-          }
+            "opacity": 44,
+            "liquidGlass": true,
+            "backdropBlur": 6,
+            "glassTint": 25,
+            "glassEdge": 30,
+            "_fillOpBeforeGlass": 100
+          },
+          "fillOpacity": 100
         },
         {
           "id": "vem16xs9",
@@ -1539,7 +1539,8 @@
             "opacity": 100,
             "smartShadow": true,
             "haloEdge": "crisp"
-          }
+          },
+          "textColor": "#ffffff"
         },
         {
           "id": "kigmg88r",
@@ -1610,10 +1611,14 @@
             "innerShadow": false,
             "backdropBlur": 0,
             "smartShadow": false,
-            "liquidGlassMode": "text"
+            "liquidGlassMode": "text",
+            "_lastBg": "#ffffff",
+            "glassTint": 50,
+            "glassEdge": 50
           },
           "fontSize": 17,
-          "align": "center"
+          "align": "center",
+          "textColor": "#c9e8e8"
         },
         {
           "id": "f3uumucv",
@@ -1722,7 +1727,7 @@
           "id": "m3ru3f4k",
           "type": "text",
           "x": 30,
-          "y": 3310,
+          "y": 3324,
           "w": 550,
           "h": 56,
           "text": "Mac Apps",
@@ -1786,7 +1791,8 @@
             "smartShadow": true,
             "haloEdge": "crisp"
           },
-          "bodyFont": "Open Sans"
+          "bodyFont": "Open Sans",
+          "textColor": "#ffffff"
         },
         {
           "id": "b5u8sz13",
@@ -1889,7 +1895,8 @@
             "shadowX": 0,
             "shadowY": 4,
             "opacity": 100,
-            "smartShadow": false
+            "smartShadow": true,
+            "haloEdge": "crisp"
           },
           "align": "center",
           "bodyFont": "Open Sans"
@@ -1924,6 +1931,180 @@
           "textColor": "#ffffff",
           "shineEffect": true,
           "shineMode": "scroll",
+          "align": "center"
+        },
+        {
+          "id": "nbljm1l6",
+          "type": "divider",
+          "x": 0,
+          "y": 3840,
+          "w": 990,
+          "h": 10,
+          "lineColor": "#e0e0e0",
+          "lineWidth": 5,
+          "lineStyle": "solid",
+          "style": {
+            "bg": "rgba(255,255,255,0.10)",
+            "border": "solid",
+            "borderColor": "rgba(255,255,255,0.32)",
+            "borderWidth": 1,
+            "radius": 0,
+            "shadow": true,
+            "shadowColor": "rgba(0,0,0,.22)",
+            "shadowBlur": 16,
+            "shadowX": 0,
+            "shadowY": 5,
+            "opacity": 10,
+            "liquidGlass": true,
+            "_preGlass": {
+              "bg": "transparent",
+              "shadow": false,
+              "shadowBlur": 2,
+              "shadowY": 1,
+              "shadowX": 0,
+              "shadowColor": "rgba(0,0,0,.9)",
+              "border": "none",
+              "borderWidth": 2,
+              "borderColor": "#307FE2",
+              "radius": 0
+            },
+            "innerShadow": true,
+            "innerStrength": 35,
+            "backdropBlur": 8
+          },
+          "locked": false
+        },
+        {
+          "id": "1c2nijq8",
+          "type": "text",
+          "x": 30,
+          "y": 3784,
+          "w": 550,
+          "h": 56,
+          "text": "Packaging Design",
+          "level": 1,
+          "style": {
+            "bg": "rgba(255,255,255,0.10)",
+            "border": "none",
+            "borderColor": "rgba(255,255,255,0.32)",
+            "borderWidth": 1,
+            "radius": 16,
+            "shadow": true,
+            "shadowColor": "rgba(0,0,0,.22)",
+            "shadowBlur": 16,
+            "shadowX": 0,
+            "shadowY": 5,
+            "opacity": 100,
+            "liquidGlass": true,
+            "_preGlass": {
+              "bg": "transparent",
+              "shadow": false,
+              "shadowBlur": 2,
+              "shadowY": 1,
+              "shadowX": 0,
+              "shadowColor": "rgba(0,0,0,.9)",
+              "border": "none",
+              "borderWidth": 2,
+              "borderColor": "#307FE2",
+              "radius": 0
+            },
+            "innerShadow": true,
+            "innerStrength": 35,
+            "backdropBlur": 40,
+            "liquidGlassMode": "text"
+          },
+          "headingFont": "Raleway",
+          "fontSize": 39,
+          "fontWeight": 700,
+          "shineEffect": true,
+          "shineMode": "scroll"
+        },
+        {
+          "id": "52k55qcu",
+          "type": "image",
+          "x": 70,
+          "y": 3940,
+          "w": 330,
+          "h": 440,
+          "src": "/assets/images/cone-v1-4-02.png",
+          "alt": "",
+          "caption": "",
+          "compress": true,
+          "lightbox": false,
+          "fullSrc": "/assets/images/cone-v1-4-02.png",
+          "style": {
+            "bg": "transparent",
+            "border": "none",
+            "borderColor": "#307FE2",
+            "borderWidth": 2,
+            "radius": 0,
+            "shadow": false,
+            "shadowColor": "rgba(0,0,0,.9)",
+            "shadowBlur": 2,
+            "shadowX": 0,
+            "shadowY": 1,
+            "opacity": 100,
+            "_lastBg": "#6b2424",
+            "liquidGlass": false,
+            "backdropBlur": 0,
+            "glassTint": 50,
+            "glassEdge": 50
+          },
+          "originalFilename": "Cone v1,4 -02.png",
+          "rawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/cone-v1-4-02.png"
+        },
+        {
+          "id": "k2h1zkwe",
+          "type": "image",
+          "x": 600,
+          "y": 3940,
+          "w": 270,
+          "h": 450,
+          "src": "/assets/images/2016-medium.png",
+          "alt": "",
+          "caption": "",
+          "compress": true,
+          "lightbox": false,
+          "fullSrc": "/assets/images/2016-medium.png",
+          "style": {
+            "bg": "transparent",
+            "border": "none",
+            "borderColor": "#307FE2",
+            "borderWidth": 2,
+            "radius": 0,
+            "shadow": false,
+            "shadowColor": "rgba(0,0,0,.9)",
+            "shadowBlur": 2,
+            "shadowX": 0,
+            "shadowY": 1,
+            "opacity": 100
+          },
+          "originalFilename": "Early 2016 Cornology Medium 9x15_D-01.png",
+          "rawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/2016-medium.png"
+        },
+        {
+          "id": "x4fc958z",
+          "type": "text",
+          "x": 355,
+          "y": 3870,
+          "w": 280,
+          "h": 60,
+          "html": "<p>Cornology Popcorn Packaging</p><p>100% Designed by Stephen Gozza</p>",
+          "style": {
+            "bg": "transparent",
+            "border": "none",
+            "borderColor": "#307FE2",
+            "borderWidth": 2,
+            "radius": 0,
+            "shadow": false,
+            "shadowColor": "rgba(0,0,0,.9)",
+            "shadowBlur": 2,
+            "shadowX": 0,
+            "shadowY": 1,
+            "opacity": 100,
+            "smartShadow": true
+          },
+          "bodyFont": "Open Sans",
           "align": "center"
         }
       ],
@@ -2655,15 +2836,15 @@
             "id": "iwa5dkaq",
             "kind": "glyph",
             "glyph": "diamond",
-            "w": 175,
+            "w": 203,
             "h": 204,
             "x": 100,
             "y": 100,
-            "rot": 0,
+            "rot": -11,
             "opacity": 100,
             "fill": {
               "kind": "solid",
-              "color": "#6e3a02",
+              "color": "#007694",
               "c2": "#1a2744",
               "angle": 135,
               "site": null,
@@ -2676,37 +2857,37 @@
             "text": "G",
             "font": "Inter",
             "weight": 900,
-            "size": 95,
-            "x": 121,
-            "y": 97,
-            "rot": 0,
+            "size": 191,
+            "x": 123,
+            "y": 106,
+            "rot": -10,
             "opacity": 100,
             "fill": {
               "kind": "gradient",
-              "color": "#ffb057",
-              "c2": "#804400",
-              "angle": 135,
+              "color": "#c9e3e8",
+              "c2": "#006a80",
+              "angle": 229,
               "site": null,
               "site2": null
             },
-            "combine": "none"
+            "combine": "intersect"
           },
           {
             "id": "a1",
             "text": "S",
             "font": "Playfair Display",
             "weight": 900,
-            "size": 134,
-            "x": 75,
-            "y": 96,
-            "rot": 1,
+            "size": 110,
+            "x": 84,
+            "y": 93,
+            "rot": -16,
             "opacity": 100,
             "fill": {
               "kind": "gradient",
               "color": "#fff3e5",
               "c2": "#6f3c1b",
               "angle": 135,
-              "site": null,
+              "site": 4,
               "site2": null
             },
             "combine": "subtract"
