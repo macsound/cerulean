@@ -2459,33 +2459,33 @@
                 "fillImage": "",
                 "fillImageRawUrl": "",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "What you see is what you publish.",
-                  "x": 12,
-                  "y": 32,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#d1d9ff"
-                },
                 "heading": {
                   "text": "Put it anywhere.",
-                  "x": 9,
-                  "y": 8,
-                  "w": 200,
-                  "h": 56,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
                   "text": "Place text, photos, video and shapes exactly where you want them. There's no template to fight.",
-                  "x": 10,
-                  "y": 66,
-                  "w": 200,
-                  "h": 100,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 9,
+                "sub": {
+                  "on": true,
+                  "text": "What you see is what you publish.",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               },
               "back": {
@@ -2497,33 +2497,33 @@
                 "fillImage": "assets/images/Screenshot 2026-12-29 at 3.40.55 PM.png",
                 "fillImageRawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-12-29 at 3.40.55 PM.png",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "",
-                  "x": 20,
-                  "y": 18,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#ffffff"
-                },
                 "heading": {
-                  "text": "More detail",
-                  "x": 20,
-                  "y": 44,
-                  "w": 200,
-                  "h": 56,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
-                  "text": "Add the back-side content here.",
-                  "x": 20,
-                  "y": 104,
-                  "w": 200,
-                  "h": 100,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": false,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               }
             },
@@ -2538,33 +2538,33 @@
                 "fillImage": "",
                 "fillImageRawUrl": "",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "parallax, shine, or drifting gradient.",
-                  "x": 12,
-                  "y": 64,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#d1d9ff"
-                },
                 "heading": {
                   "text": "Movement, when you want it.",
-                  "x": 9,
-                  "y": 8,
-                  "w": 200,
-                  "h": 56,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
-                  "text": "Effects can follow scrolling or the mouse, and stay still with reduce motion enabled on the user's device. ",
-                  "x": 10,
-                  "y": 90,
-                  "w": 200,
-                  "h": 100,
+                  "text": "Effects can follow scrolling or the mouse, and stay still with reduce motion enabled on the user's device.",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 9,
+                "sub": {
+                  "on": true,
+                  "text": "parallax, shine, or drifting gradient.",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               },
               "back": {
@@ -2576,33 +2576,33 @@
                 "fillImage": "assets/images/Screenshot 2026-12-29 at 3.39.00 PM.png",
                 "fillImageRawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-12-29 at 3.39.00 PM.png",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "",
-                  "x": 20,
-                  "y": 18,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#ffffff"
-                },
                 "heading": {
                   "text": "",
-                  "x": 20,
-                  "y": 44,
-                  "w": 200,
-                  "h": 56,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
                   "text": "",
-                  "x": 20,
-                  "y": 104,
-                  "w": 200,
-                  "h": 100,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": false,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               }
             },
@@ -2617,33 +2617,33 @@
                 "fillImage": "",
                 "fillImageRawUrl": "",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "side by side.",
-                  "x": 12,
-                  "y": 64,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#d1d9ff"
-                },
                 "heading": {
                   "text": "Test it on older devices.",
-                  "x": 9,
-                  "y": 8,
-                  "w": 200,
-                  "h": 56,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
-                  "text": "When an older browser can't show an effect, it gets a simpler version, all built into an interactive testing suite for visually comparing up to 4 browsers together. ",
-                  "x": 10,
-                  "y": 83,
-                  "w": 200,
-                  "h": 100,
+                  "text": "When an older browser can't show an effect, it gets a simpler version, all built into an interactive testing suite for visually comparing up to 4 browsers together.",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 9,
+                "sub": {
+                  "on": true,
+                  "text": "side by side.",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               },
               "back": {
@@ -2655,33 +2655,33 @@
                 "fillImage": "assets/images/Screenshot 2026-12-29 at 3.37.40 PM.png",
                 "fillImageRawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-12-29 at 3.37.40 PM.png",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "",
-                  "x": 20,
-                  "y": 18,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#ffffff"
-                },
                 "heading": {
                   "text": "",
-                  "x": 20,
-                  "y": 44,
-                  "w": 200,
-                  "h": 56,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
                   "text": "",
-                  "x": 20,
-                  "y": 104,
-                  "w": 200,
-                  "h": 100,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": false,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               }
             },
@@ -2696,33 +2696,33 @@
                 "fillImage": "",
                 "fillImageRawUrl": "",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "88 restore points",
-                  "x": 12,
-                  "y": 32,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#d1d9ff"
-                },
                 "heading": {
                   "text": "Back in Time.",
-                  "x": 9,
-                  "y": 8,
-                  "w": 200,
-                  "h": 56,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
                   "text": "Sitecraft saves restore points as you work, and you can add your own.",
-                  "x": 10,
-                  "y": 66,
-                  "w": 200,
-                  "h": 100,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 9,
+                "sub": {
+                  "on": true,
+                  "text": "88 restore points",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               },
               "back": {
@@ -2734,33 +2734,33 @@
                 "fillImage": "",
                 "fillImageRawUrl": "",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "",
-                  "x": 20,
-                  "y": 18,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#ffffff"
-                },
                 "heading": {
-                  "text": "More detail",
-                  "x": 20,
-                  "y": 44,
-                  "w": 200,
-                  "h": 56,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
-                  "text": "Add the back-side content here.",
-                  "x": 20,
-                  "y": 104,
-                  "w": 200,
-                  "h": 100,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": false,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               }
             }
