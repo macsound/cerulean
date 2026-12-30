@@ -961,8 +961,7 @@
             "shadowX": 0,
             "shadowY": 1,
             "opacity": 100,
-            "smartShadow": true,
-            "haloEdge": "crisp"
+            "smartShadow": true
           },
           "align": "center",
           "textColor": "#ffffff"
@@ -1120,33 +1119,33 @@
                 "fillImage": "assets/images/Screenshot 2026-08-09 at 4.54.40 PM.png",
                 "fillImageRawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-08-09 at 4.54.40 PM.png",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "Sitecraft",
-                  "x": 20,
-                  "y": 8,
-                  "w": 200,
-                  "h": 26,
-                  "fontSize": 27,
-                  "color": "#ffffff"
-                },
                 "heading": {
-                  "text": "GitHub Website Builder",
-                  "x": 20,
-                  "y": 39,
-                  "w": 200,
-                  "h": 56,
-                  "fontSize": 16,
+                  "text": "Sitecraft",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 27,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
-                  "text": "\nCreate fully featured websites with CSS animations, gradients, embedded images and video, all for free by hosting on GitHub",
-                  "x": 20,
-                  "y": 64,
-                  "w": 200,
-                  "h": 100,
+                  "text": "Create fully featured websites with CSS animations, gradients, embedded images and video, all for free by hosting on GitHub",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": true,
+                  "text": "GitHub Website Builder",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 16,
+                  "color": ""
                 }
               },
               "back": {
@@ -1158,33 +1157,33 @@
                 "fillImage": "assets/images/Screenshot 2026-08-09 at 4.54.40 PM.png",
                 "fillImageRawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-08-09 at 4.54.40 PM.png",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "",
-                  "x": 20,
-                  "y": 18,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#ffffff"
-                },
                 "heading": {
                   "text": "",
-                  "x": 20,
-                  "y": 44,
-                  "w": 200,
-                  "h": 56,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
                   "text": "",
-                  "x": 20,
-                  "y": 104,
-                  "w": 200,
-                  "h": 100,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": false,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               }
             },
@@ -1208,33 +1207,33 @@
                 "fillImage": "assets/images/Screenshot 2026-08-09 at 4.54.40 PM.png",
                 "fillImageRawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-08-09 at 4.54.40 PM.png",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "PastorDeck",
-                  "x": 20,
-                  "y": 8,
-                  "w": 200,
-                  "h": 26,
-                  "fontSize": 27,
-                  "color": "#ffffff"
-                },
                 "heading": {
-                  "text": "",
-                  "x": 20,
-                  "y": 39,
-                  "w": 200,
-                  "h": 56,
-                  "fontSize": 16,
+                  "text": "PastorDeck",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 27,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
                   "text": "Simplified slide builder that focuses on the content and allows the designer to theme the content without touching the slides themselves. Conveniently export to jpg-per-slide or .pptx",
-                  "x": 20,
-                  "y": 64,
-                  "w": 200,
-                  "h": 100,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": false,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 16,
+                  "color": ""
                 }
               },
               "back": {
@@ -1246,33 +1245,33 @@
                 "fillImage": "assets/images/Screenshot 2026-08-09 at 4.57.16 PM.png",
                 "fillImageRawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-08-09 at 4.57.16 PM.png",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "",
-                  "x": 20,
-                  "y": 18,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#ffffff"
-                },
                 "heading": {
                   "text": "",
-                  "x": 20,
-                  "y": 44,
-                  "w": 200,
-                  "h": 56,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
                   "text": "",
-                  "x": 20,
-                  "y": 104,
-                  "w": 200,
-                  "h": 100,
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": false,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               }
             },
@@ -1296,33 +1295,33 @@
                 "fillImage": "assets/images/Screenshot 2026-08-09 at 4.54.40 PM.png",
                 "fillImageRawUrl": "https://raw.githubusercontent.com/macsound/cerulean/main/assets/images/Screenshot 2026-08-09 at 4.54.40 PM.png",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "Bayberry",
-                  "x": 20,
-                  "y": 8,
-                  "w": 200,
-                  "h": 26,
-                  "fontSize": 27,
-                  "color": "#ffffff"
-                },
                 "heading": {
-                  "text": "",
-                  "x": 20,
-                  "y": 39,
-                  "w": 200,
-                  "h": 56,
-                  "fontSize": 16,
+                  "text": "Bayberry",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 27,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
-                  "text": "Open access presenting to a Mac with display-side persistant file storage and multi user control and access for live updating and management. ",
-                  "x": 20,
-                  "y": 64,
-                  "w": 200,
-                  "h": 100,
+                  "text": "Open access presenting to a Mac with display-side persistant file storage and multi user control and access for live updating and management.",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": false,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 16,
+                  "color": ""
                 }
               },
               "back": {
@@ -1334,33 +1333,33 @@
                 "fillImage": "",
                 "fillImageRawUrl": "",
                 "noiseAmount": 0,
-                "label": {
-                  "text": "",
-                  "x": 20,
-                  "y": 18,
-                  "w": 200,
-                  "h": 20,
-                  "fontSize": 12,
-                  "color": "#ffffff"
-                },
                 "heading": {
-                  "text": "More detail",
-                  "x": 20,
-                  "y": 44,
-                  "w": 200,
-                  "h": 56,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 22,
                   "fontWeight": 700,
                   "color": "#ffffff"
                 },
                 "body": {
-                  "text": "Add the back-side content here.",
-                  "x": 20,
-                  "y": 104,
-                  "w": 200,
-                  "h": 100,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
                   "fontSize": 14,
                   "color": "#ffffff"
+                },
+                "v": 2,
+                "pad": 20,
+                "sub": {
+                  "on": false,
+                  "text": "",
+                  "x": 0,
+                  "y": 0,
+                  "w": 0,
+                  "fontSize": 12,
+                  "color": ""
                 }
               }
             }
@@ -1537,8 +1536,7 @@
             "shadowX": 0,
             "shadowY": 1,
             "opacity": 100,
-            "smartShadow": true,
-            "haloEdge": "crisp"
+            "smartShadow": true
           },
           "textColor": "#ffffff"
         },
@@ -1789,7 +1787,7 @@
             "shadowY": 1,
             "opacity": 100,
             "smartShadow": true,
-            "haloEdge": "crisp"
+            "haloAmt": 34
           },
           "bodyFont": "Open Sans",
           "textColor": "#ffffff"
@@ -2089,7 +2087,7 @@
           "y": 4330,
           "w": 280,
           "h": 60,
-          "html": "<p>Cornology Popcorn Packaging</p><p>100% Designed by Stephen Gozza</p>",
+          "html": "<p><b>Cornology Popcorn Packaging</b></p><p><b>100% Designed by Stephen Gozza</b></p>",
           "style": {
             "bg": "transparent",
             "border": "none",
@@ -2170,7 +2168,7 @@
           "y": 2760,
           "w": 340,
           "h": 60,
-          "html": "<p>Concept ads for Vera Health<br></p>",
+          "html": "<p><b>Concept ads for Vera Health</b><br></p>",
           "style": {
             "bg": "transparent",
             "border": "none",
