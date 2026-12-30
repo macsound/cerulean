@@ -100,7 +100,7 @@
             "shadowY": 4,
             "opacity": 100
           },
-          "locked": false,
+          "locked": true,
           "fillType": "gradient",
           "gradientColor1": "#374148",
           "gradientColor2": "#018df9",
@@ -1523,7 +1523,7 @@
           "y": 160,
           "w": 150,
           "h": 30,
-          "html": "<p><a href=\"netroundtrip/\" target=\"_self\">NetRoundTrip</a></p>",
+          "html": "<p><a href=\"netroundtrip/\" target=\"_self\"><b>NetRoundTrip</b></a></p>",
           "style": {
             "bg": "transparent",
             "border": "none",
@@ -1538,7 +1538,8 @@
             "opacity": 100,
             "smartShadow": true
           },
-          "textColor": "#ffffff"
+          "textColor": "#ffffff",
+          "bodyFont": "Open Sans"
         },
         {
           "id": "kigmg88r",
@@ -1773,7 +1774,7 @@
           "y": 160,
           "w": 160,
           "h": 30,
-          "html": "<p><a href=\"parametric-light-louver-generator/\" target=\"_self\">Louver Designer</a></p>",
+          "html": "<p><a href=\"parametric-light-louver-generator/\" target=\"_self\"><b>Louver Designer</b></a></p>",
           "style": {
             "bg": "transparent",
             "border": "none",
@@ -1893,8 +1894,7 @@
             "shadowX": 0,
             "shadowY": 4,
             "opacity": 100,
-            "smartShadow": true,
-            "haloEdge": "crisp"
+            "smartShadow": true
           },
           "align": "center",
           "bodyFont": "Open Sans"
