@@ -3,20 +3,20 @@
 @import url('https://fonts.googleapis.com/css2?family=Open+Sans&display=swap');
 /* Theme tokens: link this file from any page and use var(--sc-bg), var(--sc-text), var(--sc-accent), var(--sc-surface), var(--sc-border), var(--sc-muted), var(--sc-heading-font) … */
 :root{
-  --sc-bg:#31566d;
+  --sc-bg:#616161;
   --sc-text:#e7d7c5;
   --sc-accent:#216318;
   --sc-on-accent:#ffffff;
-  --sc-surface:#3e5f73;
-  --sc-surface-2:#476578;
-  --sc-border:#597280;
-  --sc-muted:#959d9d;
-  --sc-accent-soft:#2d595a;
+  --sc-surface:#6a6968;
+  --sc-surface-2:#716f6d;
+  --sc-border:#7e7b77;
+  --sc-muted:#aba298;
+  --sc-accent-soft:#536151;
   --sc-heading-font:'Raleway',sans-serif;
   --sc-body-font:'Open Sans',sans-serif;
   --sc-radius:8px;
 }
-body{font-family:'Open Sans',sans-serif;color:#e7d7c5;background:#31566d;margin:0}
+body{font-family:'Open Sans',sans-serif;color:#e7d7c5;background:#616161;margin:0}
 h1,h2,h3,h4,h5,h6{font-family:'Raleway',sans-serif}
 a{color:#216318}
 .sc-page{position:relative;width:100%;max-width:960px;margin:0 auto}
