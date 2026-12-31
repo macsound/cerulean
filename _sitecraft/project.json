@@ -108,23 +108,23 @@
           "gradientType": "linear",
           "gradientStops": [
             {
-              "color": "#ffffff",
+              "color": "#2b3346",
               "pos": 3
             },
             {
-              "color": "#60cbd2",
+              "color": "#608cd2",
               "pos": 30
             },
             {
-              "color": "#e3edf2",
+              "color": "#6f7695",
               "pos": 37
             },
             {
-              "color": "#d6fcff",
+              "color": "#2d3b52",
               "pos": 36
             },
             {
-              "color": "#00fffb",
+              "color": "#1a1c3d",
               "pos": 100
             }
           ],
@@ -1551,8 +1551,8 @@
         {
           "id": "kigmg88r",
           "type": "text",
-          "x": 50,
-          "y": 344,
+          "x": 70,
+          "y": 350,
           "w": 550,
           "h": 56,
           "text": "Video Content Production",
@@ -1624,7 +1624,7 @@
           },
           "fontSize": 17,
           "align": "center",
-          "textColor": "#c9e8e8",
+          "textColor": "#ffffff",
           "bodyFont": "Open Sans"
         },
         {
@@ -1648,9 +1648,17 @@
             "shadowY": 1,
             "opacity": 100,
             "liquidGlass": false,
-            "backdropBlur": 0
+            "backdropBlur": 0,
+            "innerShadow": false
           },
-          "iconId": "evxij61y"
+          "iconId": "evxij61y",
+          "shineMode": "scroll1",
+          "shineEffect": false,
+          "parallax": {
+            "by": "scroll",
+            "part": "whole",
+            "amt": -73
+          }
         },
         {
           "id": "9cpj0zko",
@@ -1689,7 +1697,7 @@
           "id": "o500qt00",
           "type": "text",
           "x": 30,
-          "y": 3250,
+          "y": 3260,
           "w": 550,
           "h": 56,
           "text": "Experiential Marketing ",
@@ -1734,7 +1742,7 @@
           "id": "m3ru3f4k",
           "type": "text",
           "x": 30,
-          "y": 3810,
+          "y": 3800,
           "w": 550,
           "h": 56,
           "text": "Mac Apps",
@@ -1983,7 +1991,7 @@
         {
           "id": "1c2nijq8",
           "type": "text",
-          "x": 40,
+          "x": 30,
           "y": 4240,
           "w": 550,
           "h": 56,
@@ -2091,7 +2099,7 @@
         {
           "id": "x4fc958z",
           "type": "text",
-          "x": 370,
+          "x": 340,
           "y": 4330,
           "w": 280,
           "h": 60,
@@ -2951,7 +2959,7 @@
           {
             "id": "iwa5dkaq",
             "kind": "glyph",
-            "glyph": "diamond",
+            "glyph": "shield",
             "w": 203,
             "h": 204,
             "x": 100,
@@ -2960,13 +2968,14 @@
             "opacity": 100,
             "fill": {
               "kind": "solid",
-              "color": "#007694",
+              "color": "#004094",
               "c2": "#1a2744",
               "angle": 135,
               "site": null,
               "site2": null
             },
-            "combine": "none"
+            "combine": "none",
+            "shine": false
           },
           {
             "id": "a2",
@@ -2980,13 +2989,14 @@
             "opacity": 100,
             "fill": {
               "kind": "gradient",
-              "color": "#c9e3e8",
-              "c2": "#006a80",
+              "color": "#e8c9c9",
+              "c2": "#002b80",
               "angle": 229,
               "site": null,
               "site2": null
             },
-            "combine": "intersect"
+            "combine": "intersect",
+            "shine": true
           },
           {
             "id": "a1",
@@ -3000,10 +3010,10 @@
             "opacity": 100,
             "fill": {
               "kind": "gradient",
-              "color": "#fff3e5",
-              "c2": "#6f3c1b",
+              "color": "#120d35",
+              "c2": "#6f1b1b",
               "angle": 135,
-              "site": 4,
+              "site": null,
               "site2": null
             },
             "combine": "subtract"
