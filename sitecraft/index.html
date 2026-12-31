@@ -49,8 +49,8 @@ html{scroll-behavior:smooth}
   transform:skewX(-20deg);pointer-events:none}
 .sc-shine.sc-shine-loop::after{animation:sc-shine-sweep 2.6s ease-in-out infinite}
 .sc-shine.sc-shine-play::after{animation:sc-shine-sweep-once 1.3s ease-in-out 1}
-@keyframes sc-shine-sweep{0%{left:-75%}55%{left:125%}100%{left:125%}}
-@keyframes sc-shine-sweep-once{0%{left:-75%}100%{left:125%}}
+@keyframes sc-shine-sweep{0%{transform:translateX(0) skewX(-20deg)}55%,100%{transform:translateX(400%) skewX(-20deg)}}
+@keyframes sc-shine-sweep-once{0%{transform:translateX(0) skewX(-20deg)}100%{transform:translateX(400%) skewX(-20deg)}}
 /* Text shine: unlike the box shine above, this one is clipped to the LETTERS. A
    copy of the text, drawn on top, whose only visible part is a moving highlight
    (background-clip:text). The same loop/once/scroll/repeat classes drive it. */
@@ -68,6 +68,17 @@ html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){.sc-shine.sc-shine-loop::after,.sc-shine.sc-shine-play::after{animation:sc-shine-sweep-once 1s ease-in-out 1!important}.sc-tshine.sc-shine-loop,.sc-tshine.sc-shine-play{animation:sc-tshine-sweep-once 1s ease-in-out 1!important}}
 @keyframes sc-tshine-sweep{0%{background-position:150% 0}55%{background-position:-50% 0}100%{background-position:-50% 0}}
 @keyframes sc-tshine-sweep-once{0%{background-position:150% 0}100%{background-position:-50% 0}}
+.sc-tshine.sc-ts{background-image:none!important;animation:none!important;filter:none!important}
+.sc-tsw{position:absolute;left:0;top:-40px;bottom:-40px;width:250%;will-change:transform;transform:translateX(-90%);-webkit-mask-image:linear-gradient(105deg,rgba(0,0,0,0) 42%,rgba(0,0,0,.95) 50%,rgba(0,0,0,0) 58%);mask-image:linear-gradient(105deg,rgba(0,0,0,0) 42%,rgba(0,0,0,.95) 50%,rgba(0,0,0,0) 58%)}
+.sc-tshine-glow>.sc-tsw{-webkit-mask-image:linear-gradient(105deg,rgba(0,0,0,0) 34%,#000 50%,rgba(0,0,0,0) 66%);mask-image:linear-gradient(105deg,rgba(0,0,0,0) 34%,#000 50%,rgba(0,0,0,0) 66%)}
+.sc-tsc{position:absolute;left:0;width:40%;top:40px;bottom:40px;will-change:transform;transform:translateX(225%)}
+.sc-tshine .sc-tsi,.sc-tshine .sc-tsi *{color:#fff!important;-webkit-text-fill-color:#fff!important}
+.sc-shine-loop>.sc-tsw{animation:sc-tsw 2.6s ease-in-out infinite}.sc-shine-loop>.sc-tsw>.sc-tsc{animation:sc-tsc 2.6s ease-in-out infinite}
+.sc-shine-play>.sc-tsw{animation:sc-tsw1 1.3s ease-in-out 1}.sc-shine-play>.sc-tsw>.sc-tsc{animation:sc-tsc1 1.3s ease-in-out 1}
+.sc-off>.sc-tsw,.sc-off>.sc-tsw>.sc-tsc{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.sc-shine-loop>.sc-tsw,.sc-shine-play>.sc-tsw{animation:sc-tsw1 1s ease-in-out 1!important}.sc-shine-loop>.sc-tsw>.sc-tsc,.sc-shine-play>.sc-tsw>.sc-tsc{animation:sc-tsc1 1s ease-in-out 1!important}}
+@keyframes sc-tsw{0%{transform:translateX(-90%)}55%,100%{transform:translateX(30%)}}@keyframes sc-tsc{0%{transform:translateX(225%)}55%,100%{transform:translateX(-75%)}}
+@keyframes sc-tsw1{0%{transform:translateX(-90%)}100%{transform:translateX(30%)}}@keyframes sc-tsc1{0%{transform:translateX(225%)}100%{transform:translateX(-75%)}}
 /* Tiles — matches the editor's CSS exactly, since both need to look identical */
 .sc-tiles-wrap{display:flex;width:100%}
 .sc-tiles-track{display:flex;overflow:hidden;transition:transform .4s ease}
@@ -282,6 +293,17 @@ html{scroll-behavior:smooth}
 
 <script>
 (function(){
+  function scTS(el){
+  var old=el.querySelector('.sc-tsw');if(old)old.parentNode.removeChild(old);
+  if(!window.CSS||!CSS.supports||!(CSS.supports('mask-image','linear-gradient(#000,#000)')||CSS.supports('-webkit-mask-image','linear-gradient(#000,#000)')))return;
+  var c=el.cloneNode(true),w=document.createElement('span'),m=document.createElement('span'),i,a=[].slice.call(c.attributes);
+  for(i=0;i<a.length;i++)if(/^data-(?!ink)/.test(a[i].name))c.removeAttribute(a[i].name);
+  c.className=(c.className.replace(/\b(?:sc-tshine-glow|sc-tshine|sc-shine-loop|sc-shine-play|sc-ts|sc-off|sc-fx|ce-shine-layer)\b/g,'')+' sc-tsi').trim();
+  c.style.position='absolute';c.style.left=c.style.top=c.style.right=c.style.bottom='0';c.style.zIndex='auto';
+  w.className='sc-tsw';m.className='sc-tsc';m.appendChild(c);w.appendChild(m);el.appendChild(w);el.classList.add('sc-ts');
+  if(window.IntersectionObserver&&!el._tsIo){el._tsIo=new IntersectionObserver(function(e){el.classList.toggle('sc-off',!e[e.length-1].isIntersecting);},{rootMargin:'150px'});el._tsIo.observe(el);}
+}
+  [].slice.call(document.querySelectorAll('.sc-tshine')).forEach(scTS);
   function play(el){el.classList.remove('sc-shine-play');void el.offsetWidth;el.classList.add('sc-shine-play');}
   document.querySelectorAll('.sc-shine,.sc-tshine').forEach(function(el){
     var mode=el.getAttribute('data-shine-mode')||'loop';
