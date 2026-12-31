@@ -76,7 +76,7 @@
         }
       ],
       "_migrated": true,
-      "height": 4890,
+      "height": 4960,
       "elements": [
         {
           "id": "bpoa7v8g",
@@ -84,7 +84,7 @@
           "x": 0,
           "y": 0,
           "w": 960,
-          "h": 4890,
+          "h": 4960,
           "shapeType": "rect",
           "fillColor": "#ff52f9",
           "style": {
@@ -100,7 +100,7 @@
             "shadowY": 4,
             "opacity": 100
           },
-          "locked": false,
+          "locked": true,
           "fillType": "gradient",
           "gradientColor1": "#374148",
           "gradientColor2": "#018df9",
@@ -144,7 +144,8 @@
             "trigger": "once",
             "interval": 5,
             "mode": "drift"
-          }
+          },
+          "pageBg": true
         },
         {
           "id": "a28q909t",
