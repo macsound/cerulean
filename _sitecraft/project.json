@@ -1617,7 +1617,8 @@
           },
           "fontSize": 17,
           "align": "center",
-          "textColor": "#c9e8e8"
+          "textColor": "#c9e8e8",
+          "bodyFont": "Open Sans"
         },
         {
           "id": "f3uumucv",
