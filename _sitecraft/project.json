@@ -100,7 +100,7 @@
             "shadowY": 4,
             "opacity": 100
           },
-          "locked": true,
+          "locked": false,
           "fillType": "gradient",
           "gradientColor1": "#374148",
           "gradientColor2": "#018df9",
@@ -137,6 +137,13 @@
             "amount": 49,
             "fade": "none",
             "seed": 7
+          },
+          "gradMotion": {
+            "angle": 0,
+            "speed": 5,
+            "trigger": "once",
+            "interval": 5,
+            "mode": "drift"
           }
         },
         {
