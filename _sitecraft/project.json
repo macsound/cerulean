@@ -6,7 +6,7 @@
     "headingFont": "Raleway",
     "bodyFont": "Open Sans",
     "accentColor": "#216318",
-    "bgColor": "#616161",
+    "bgColor": "#1c1e3e",
     "textColor": "#e7d7c5",
     "pageWidth": "medium",
     "sidePadding": 24,
@@ -135,15 +135,8 @@
             "scale": 58,
             "light": 315,
             "amount": 49,
-            "fade": "none",
+            "fade": "down",
             "seed": 7
-          },
-          "gradMotion": {
-            "angle": 0,
-            "speed": 5,
-            "trigger": "once",
-            "interval": 5,
-            "mode": "drift"
           },
           "pageBg": true
         },
@@ -2920,7 +2913,7 @@
   },
   "siteFooter": {
     "show": true,
-    "bgColor": "#32566d",
+    "bgColor": "#1b1f3f",
     "textColor": "#cccccc",
     "socialLinks": [
       {
